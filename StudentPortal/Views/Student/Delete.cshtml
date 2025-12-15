@@ -1,0 +1,12 @@
+﻿@model StudentPortal.Models.Student
+
+<h2>Delete Student</h2>
+
+<p>Are you sure?</p>
+
+<p><strong>@Model.StudentName</strong></p>
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="StudentId" />
+    <button type="submit">Yes, Delete</button>
+</form>

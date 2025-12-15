@@ -1,0 +1,31 @@
+﻿@model StudentPortal.Models.Student
+
+<h2>Student Registration</h2>
+
+<form asp-action="Create" method="post">
+    <div>
+        <label asp-for="StudentId"></label>
+        <input asp-for="StudentId" />
+        <span asp-validation-for="StudentId"></span>
+    </div>
+
+    <div>
+        <label asp-for="StudentName"></label>
+        <input asp-for="StudentName" />
+        <span asp-validation-for="StudentName"></span>
+    </div>
+
+    <div>
+        <label asp-for="Department"></label>
+        <input asp-for="Department" />
+        <span asp-validation-for="Department"></span>
+    </div>
+
+    <div>
+        <label asp-for="Email"></label>
+        <input asp-for="Email" />
+        <span asp-validation-for="Email"></span>
+    </div>
+
+    <button type="submit">Save</button>
+</form>

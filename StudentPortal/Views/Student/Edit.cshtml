@@ -1,0 +1,18 @@
+﻿@model StudentPortal.Models.Student
+
+<h2>Edit Student</h2>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="StudentId" />
+
+    <label>Name</label>
+    <input asp-for="StudentName" />
+
+    <label>Department</label>
+    <input asp-for="Department" />
+
+    <label>Email</label>
+    <input asp-for="Email" />
+
+    <button type="submit">Update</button>
+</form>

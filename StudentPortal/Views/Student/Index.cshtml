@@ -1,0 +1,33 @@
+﻿@model List<StudentPortal.Models.Student>
+
+<h1>Air University Student Portal</h1>
+<p>Register and manage student information online.</p>
+
+<a asp-action="Create" class="btn btn-primary">Add New Student</a>
+
+<table class="table table-bordered mt-3">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Email</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var s in Model)
+        {
+            <tr>
+                <td>@s.StudentId</td>
+                <td>@s.StudentName</td>
+                <td>@s.Department</td>
+                <td>@s.Email</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@s.StudentId">Edit</a> |
+                    <a asp-action="Delete" asp-route-id="@s.StudentId">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
